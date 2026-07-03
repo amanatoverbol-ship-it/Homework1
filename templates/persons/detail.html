@@ -1,0 +1,10 @@
+<h1>Name: {{ pers_id.name }}</h1>
+<img src = "{{ pers_id.photo.url }}" alt="" width="300" height="250">
+<p> Age: {{ pers_id.age }}  </p>
+<p> Region: {{ pers_id.realm }}  </p>
+{% if pers_id.profession %}
+    <p> Profession: {{ pers_id.profession }}  </p>
+{% else %}
+    <p> Profession: No profession available.  </p>
+{% endif %}
+<p> Created: {{ pers_id.created }}  </p>

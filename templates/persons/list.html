@@ -1,0 +1,22 @@
+<h1>Eminent Persons of Kyrgyzstan</h1>
+<o1>
+    {%for i in pers%}
+      <li><img src = "{{ i.photo.url }}" alt="" width="300" height="250">
+      <p> Name:{{i.name}} </p>
+      <p> New created: {{i.created}} </p>
+      <p> <a href = "/list/{{i.id}}/"> Details</a> </p>
+      </li>
+    {%endfor%}
+</o1>
+
+<h1>Weather Records</h1>
+<ul>
+    {% for record in weather_records %}
+        <li>
+            <p>City: {{ record.city }}</p>
+            <p>Temperature: {{ record.temperature }}°C</p>
+            <p>Description: {{ record.description }}</p>
+            <p>Created At: {{ record.created_at }}</p>
+        </li>
+    {% endfor %}
+</ul>
